@@ -6,8 +6,8 @@ I've used Grok CLI since it launched and Grokbox since it was released. With Gro
 
 ## What I'm building
 
-- **Motor-control network.** My own motor-control network, with custom node boards, a Raspberry Pi host, and my own firmware. Prototype nodes are running on my bench.
-- **Indoor rover.** A small 3D-printed rover that will run on that network. The chassis is printing now.
+- **Motor-control network.** My own motor-control network, with custom node boards, a Raspberry Pi host, and my own firmware. Grok helped me design the node boards. The boards are produced and working on my bench.
+- **Indoor rover.** A small 3D-printed rover that will run on that network. Grok helped me design the rover model, and the chassis is printing now.
 - **JARVAS (Jetson-Assisted Residential Voice Automation System).** My local house assistant runs on Jetson boards at home, with a Rails manager on my Mac. Grok helped me design and build a simple iPhone app for it, and I use it from anywhere over Tailscale.
 - **Lantern Brain.** A walkway of lanterns that light up and follow you as you walk. Grok helped me design the weatherproof 3D-printed enclosures. Code: [lantern-project](https://github.com/robertleelittleiii/lantern-project)
 - **Custom Ender 3 Pro.** With Grok's help I rebuilt it with a dual print head fed straight from the top, a nozzle cam, and a Raspberry Pi. When the Pi cut power mid-print on an error, the printer's current kept fusing the latching relay, and replacements were too expensive, so my bots and I designed and built a solid-state relay instead.
